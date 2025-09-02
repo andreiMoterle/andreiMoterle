@@ -21,7 +21,7 @@
 
 ###
 
-<p align="left">Dev Full Stack Laravel<br>Dev Full Stack Codeigniter</p>
+<p align="left">Dev Full Stack Laravel<br>Dev Full Stack Codeigniter<br>Dev Wordpress<br>Dev Shopify</p>
 
 ###
 
